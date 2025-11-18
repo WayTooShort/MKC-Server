@@ -1,0 +1,7 @@
+{
+  "name": "Map One",
+  "territories": null,
+  "territoryConnections": null,
+  "startCoins": 5,
+  "minPlayers": 2
+}

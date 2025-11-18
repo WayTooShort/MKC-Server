@@ -1,0 +1,4 @@
+-PORT=4444
+-BOARD_CONFIG=mkc_server/src/test/test-configs/board.json
+-GAME_CONFIG=mkc_server/src/test/test-configs/game.json
+-BAD_WORDS_URL=https://bw-1.bad-words.de/check

@@ -1,0 +1,125 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Server Test GUI</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+				<!--Header-->
+					<header id="header">
+					</header>
+				<div class="fade-in">
+				<!-- Main -->
+					<div id="main">
+						<article class="post featured">
+							<!-- Header -->
+							<header class="major">
+								<span class="date">Version 2.3.1</span>
+								<h2>Server Test GUI</h2>
+							</header>
+
+							<!-- Connect -->
+							<div class="field">
+								<h4>Connect to Websocket</h4>
+<!--									<input type="text" name="name" id="connect" value="ws://84.137.219.218:3000/">-->
+								<input type="text" name="name" id="connect" value="ws://localhost:4444/">
+								<ul class="actions special">
+									<li><button class="button small" id="connect-button">Connect</button></li>
+									<li><button class="button small" type="submit" id="connect-player">Login as Player</button></li>
+									<li><button class="button small" type="submit" id="connect-spectator">Login as Spectator</button></li>
+									<li><button class="button small" type="submit" id="connect-ai">Login as AI</button></li>
+									<li><button class="button small" id="reConnect-button" style="display: none">Reconnect</button></li>
+<!--										<li><button class="button small hidden" id="ready-button">Ready</button></li>-->
+								</ul>
+<!--									<ul class="actions special">-->
+<!--										<li><button class="button small hidden" id="reConnect-button">Reconnect</button></li>-->
+<!--									</ul>-->
+							</div>
+
+							<hr>
+
+							<!-- Input -->
+<!--								<div class="field">-->
+<!--									<h4>Input</h4>-->
+								<h5>Quick Actions</h5>
+								<ul class="actions special">
+									<li><button class="button small" id="ready-button">Ready</button></li>
+									<li><button class="button small" id="text-message-button">Text Message</button></li>
+									<li><button class="button small" id="pause-button">Pause</button></li>
+									<li><button class="button small" id="unpause-button">Unpause</button></li>
+								</ul>
+						</article>
+<!--							<hr>-->
+						<article class="post featured">
+							<h5 id="template-header">Current Phase: DISCONNECTED</h5>
+							<ul class="actions special">
+								<li><button class="button small" id="recruit-template">Recruit Request</button></li>
+								<li><button class="button small" id="movement-template">Movement Request</button></li>
+								<li><button class="button small" id="fight-template">Fight Request</button></li>
+								<li><button class="button small" id="end-template">End Request</button></li>
+							</ul>
+							<pre><code contenteditable="true" spellcheck="false" id="input">Write code here!</code></pre>
+							<ul class="actions special">
+								<li><button class="button small" type="submit" id="send-button">Send</button></li>
+							</ul>
+							<div class="align-center" id="player-id" style="font-size: 0.9rem">PlayerID</div>
+						</article>
+						<section class="posts">
+
+							<article>
+<!--								<h5>GameState</h5>-->
+								<div class="field" id="last-gameState-players">
+									<pre>
+										<code>Players</code>
+									</pre>
+								</div>
+							</article>
+
+							<article>
+								<div class="field" id="last-gameState-territories">
+									<pre>
+										<code>Territories</code>
+									</pre>
+								</div>
+							</article>
+
+						</section>
+
+							<!-- Output -->
+						<article class="post featured">
+<!--							<h4>Output</h4>-->
+							<ul class="actions special">
+								<li><button class="button small" type="submit" id="toggle-messages">Important Messages</button></li>
+							</ul>
+							<div class="field" id="messages" style="display: none"></div>
+							<div class="field" id="opt-messages" style="display: block"></div>
+						</article>
+						<!-- Footer -->
+						<footer>
+
+						</footer>
+					</div>
+
+				<!-- Copyright -->
+					<div id="copyright">
+						<ul><li>&copy; Team 04</li><li>SoPra</a></li></ul>
+					</div>
+
+				</div>
+
+		<!-- Scripts -->
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/jquery.scrollex.min.js"></script>
+		<script src="assets/js/jquery.scrolly.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+		<script src="assets/js/websocket.js"></script>
+		<script src="assets/js/input-templates.js"></script>
+
+	</body>
+</html>

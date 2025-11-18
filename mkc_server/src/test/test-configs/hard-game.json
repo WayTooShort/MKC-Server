@@ -1,0 +1,84 @@
+{
+  "maxRounds": 10,
+  "captureThreshold": 2,
+  "captureThresholdGoldMine": 5,
+  "coinsPerTerritory": 25,
+  "coinsPerTerritoryGoldMine": 50,
+  "units": [
+    {
+      "name": "TOASTS",
+      "recruitingCost": 18,
+      "maintenanceCost": 9,
+      "fightingPower": 18
+    },
+    {
+      "name": "DUMBAS",
+      "recruitingCost": 20,
+      "maintenanceCost": 10,
+      "fightingPower": 20
+    },
+    {
+      "name": "KOOBRAS",
+      "recruitingCost": 22,
+      "maintenanceCost": 11,
+      "fightingPower": 22
+    }
+  ],
+  "maxUnitThreshold": 15,
+  "maxUnitThresholdGoldMine": 20,
+  "startUnits": {
+    "TOASTS": 2,
+    "DUMBAS": 2,
+    "KOOBRAS": 2
+  },
+  "territoryModifier": {
+    "PLAINS": {
+      "TOASTS": 1.2,
+      "DUMBAS": 1.1,
+      "KOOBRAS": 1.3
+    },
+    "WATERS": {
+      "TOASTS": 1.3,
+      "DUMBAS": 1.1,
+      "KOOBRAS": 1.2
+    },
+    "LAVA": {
+      "TOASTS": 1.1,
+      "DUMBAS": 1.2,
+      "KOOBRAS": 1.3
+    },
+    "DESERT": {
+      "TOASTS": 1.1,
+      "DUMBAS": 1.3,
+      "KOOBRAS": 1.2
+    },
+    "SNOW": {
+      "TOASTS": 1.2,
+      "DUMBAS": 1.3,
+      "KOOBRAS": 1.1
+    }
+  },
+  "defenderModifier": 1.2,
+  "winnerModifier": 0.4,
+  "loserModifier": 0.6,
+  "territoryDangerModifier": {
+    "PLAINS": 1.1,
+    "WATERS": 1.2,
+    "LAVA": 1.8,
+    "DESERT": 1.4,
+    "SNOW": 1.3,
+    "POISONFOREST": 1.6
+  },
+  "desertionModifier": {
+    "TOASTS": 0.05,
+    "DUMBAS": 0.1,
+    "KOOBRAS": 0.15
+  },
+  "roundTimeout": {
+    "RECRUIT": 180000,
+    "MOVEMENT": 180000,
+    "FIGHT": 180000
+  },
+  "maxErrorStrikes": 100,
+  "chatTimeout": 100
+}

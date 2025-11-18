@@ -1,0 +1,56 @@
+{
+  "messageType": "LOBBY_INFO",
+  "spectators": [
+    "Player2345",
+    "Player2239"
+  ],
+  "players": [
+    {
+      "type": "PLAYER",
+      "name": "Player2276",
+      "character": "MARIUS"
+    },
+    {
+      "type": "AI",
+      "name": "Player2536",
+      "character": null
+    },
+    {
+      "type": "AI",
+      "name": "Player5236",
+      "character": "LUIS"
+    },
+    {
+      "type": "PLAYER",
+      "name": "Player1236",
+      "character": null
+    },
+    {
+      "type": "PLAYER",
+      "name": "Player2296",
+      "character": null
+    },
+    {
+      "type": "PLAYER",
+      "name": "Player2230",
+      "character": null
+    },
+    {
+      "type": "PLAYER",
+      "name": "Player2238",
+      "character": null
+    }
+  ],
+  "availableCharacters": [
+    "JONNI",
+    "BROWSER",
+    "PENNI",
+    "DARIA",
+    "WARIUS",
+    "WALUIS",
+    "BU_HU",
+    "TULPLENA",
+    "BIRGIT",
+    "DON_THE_KING"
+  ]
+}

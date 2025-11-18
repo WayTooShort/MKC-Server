@@ -1,0 +1,20 @@
+{
+  "maxRounds": 10,
+  "captureTreshold": 2,
+  "captureTresholdGoldmine": 3,
+  "coinsPerTerritory": 2,
+  "coinsPergTerritoryGoldmine": 3,
+  "units": null,
+  "maxUnitTreshold": 10,
+  "maxUnitTresholdGoldmine": 15,
+  "startUnits": null,
+  "territoryModifier": null,
+  "defenderModifier": 0,
+  "winnerModifier": 0,
+  "loserModifier": 0,
+  "territoryDangerModifier": null,
+  "desertionModifier": null,
+  "roundTimeout": null,
+  "maxErrorStrikes": 3,
+  "chatTimeout": 2000
+}

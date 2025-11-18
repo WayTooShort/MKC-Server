@@ -1,0 +1,309 @@
+{
+  "name": "Map6",
+  "territories": [
+    {
+      "id": 1,
+      "terrain": "SNOW",
+      "goldMine": true,
+      "startField": false
+    },
+    {
+      "id": 2,
+      "terrain": "LAVA",
+      "goldMine": true,
+      "startField": false
+    },
+    {
+      "id": 3,
+      "terrain": "LAVA",
+      "goldMine": true,
+      "startField": false
+    },
+    {
+      "id": 4,
+      "terrain": "WATERS",
+      "goldMine": false,
+      "startField": true
+    },
+    {
+      "id": 5,
+      "terrain": "LAVA",
+      "goldMine": true,
+      "startField": false
+    },
+    {
+      "id": 6,
+      "terrain": "LAVA",
+      "goldMine": true,
+      "startField": false
+    },
+    {
+      "id": 7,
+      "terrain": "WATERS",
+      "goldMine": false,
+      "startField": true
+    },
+    {
+      "id": 8,
+      "terrain": "WATERS",
+      "goldMine": false,
+      "startField": true
+    },
+    {
+      "id": 9,
+      "terrain": "SNOW",
+      "goldMine": false,
+      "startField": true
+    },
+    {
+      "id": 10,
+      "terrain": "DESERT",
+      "goldMine": false,
+      "startField": false
+    },
+    {
+      "id": 11,
+      "terrain": "DESERT",
+      "goldMine": false,
+      "startField": false
+    },
+    {
+      "id": 12,
+      "terrain": "SNOW",
+      "goldMine": false,
+      "startField": true
+    },
+    {
+      "id": 13,
+      "terrain": "DESERT",
+      "goldMine": false,
+      "startField": false
+    },
+    {
+      "id": 14,
+      "terrain": "DESERT",
+      "goldMine": false,
+      "startField": false
+    },
+    {
+      "id": 15,
+      "terrain": "SNOW",
+      "goldMine": false,
+      "startField": true
+    },
+    {
+      "id": 16,
+      "terrain": "DESERT",
+      "goldMine": false,
+      "startField": false
+    },
+    {
+      "id": 17,
+      "terrain": "DESERT",
+      "goldMine": false,
+      "startField": false
+    },
+    {
+      "id": 18,
+      "terrain": "SNOW",
+      "goldMine": false,
+      "startField": true
+    },
+    {
+      "id": 19,
+      "terrain": "DESERT",
+      "goldMine": false,
+      "startField": false
+    },
+    {
+      "id": 20,
+      "terrain": "DESERT",
+      "goldMine": false,
+      "startField": false
+    },
+    {
+      "id": 21,
+      "terrain": "POISONFOREST",
+      "goldMine": false,
+      "startField": false
+    },
+    {
+      "id": 22,
+      "terrain": "POISONFOREST",
+      "goldMine": false,
+      "startField": false
+    },
+    {
+      "id": 23,
+      "terrain": "POISONFOREST",
+      "goldMine": false,
+      "startField": false
+    },
+    {
+      "id": 24,
+      "terrain": "PLAINS",
+      "goldMine": false,
+      "startField": false
+    },
+    {
+      "id": 25,
+      "terrain": "PLAINS",
+      "goldMine": false,
+      "startField": false
+    },
+    {
+      "id": 26,
+      "terrain": "PLAINS",
+      "goldMine": false,
+      "startField": false
+    }
+  ],
+  "territoryConnections": [
+    [
+      5,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      11,
+      10
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      12,
+      14
+    ],
+    [
+      14,
+      13
+    ],
+    [
+      7,
+      22
+    ],
+    [
+      22,
+      25
+    ],
+    [
+      3,
+      15
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      17,
+      15
+    ],
+    [
+      17,
+      16
+    ],
+    [
+      21,
+      4
+    ],
+    [
+      21,
+      24
+    ],
+    [
+      5,
+      18
+    ],
+    [
+      18,
+      20
+    ],
+    [
+      18,
+      19
+    ],
+    [
+      19,
+      20
+    ],
+    [
+      8,
+      23
+    ],
+    [
+      23,
+      26
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "startCoins": 500,
+  "minPlayers": 2
+}

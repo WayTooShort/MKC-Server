@@ -1,0 +1,18 @@
+<configuration>
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+<!--        <layout class="ch.qos.logback.classic.PatternLayout">-->
+<!--            <pattern>%date %green(%level) %yellow([%thread]) %cyan(%logger{10}) [%file : %line] %msg%n</pattern>-->
+<!--        </layout>-->
+        <encoder>
+            <pattern>%date %green(%level) %yellow([%thread]) %cyan(%logger{10}) %cyan([%file:%line]) %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <logger name="one.microstream" level="info" additivity="false">
+        <appender-ref ref="CONSOLE"/>
+    </logger>
+
+    <root level="debug">
+        <appender-ref ref="CONSOLE" />
+    </root>
+</configuration>
